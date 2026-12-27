@@ -12,10 +12,9 @@ I have strong foundations in computer science and a genuine passion for operatin
 
 I'm also fascinated by how systems communicate, how networks are built, and how security mechanisms protect the infrastructures we rely on every day. I enjoy learning, experimenting, breaking things in my lab, and building a deeper understanding of technology rather than simply using it.
 
-- 🎓 BSc in Computer Science and Cybersecurity — University of Naples Parthenope
-- 🎓 MSc student in Cybersecurity and Cloud Technologies — University of Salerno
-- 🐧 Linux enthusiast and open-source supporter
-- 💻 Building projects with Python, Docker and open-source technologies
+- BSc in Computer Science and Cybersecurity — University of Naples Parthenope
+- MSc student in Cybersecurity and Cloud Technologies — University of Salerno
+- Linux enthusiast and open-source supporter
 
 ### Let's Connect
 
