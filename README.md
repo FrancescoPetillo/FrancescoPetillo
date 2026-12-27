@@ -4,7 +4,8 @@
 <p align="center">
   Computer & Cybersecurity Engineer, currently pursuing an MSc in Cybersecurity and Cloud Technologies.
 </p>
-### About Me
+
+### About me
 
 I'm a curious and motivated person who has always loved technology and understanding how things work.
 
