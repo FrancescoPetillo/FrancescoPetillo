@@ -19,10 +19,7 @@ I’m based in Naples, Italy, but always open to meeting people from anywhere in
 
 If you have an idea or just want to say hello, don’t hesitate to reach out!
 
-⸻
 
 <p align="center">
-  <a href="https://github.com/FrancescoPetillo">GitHub</a>
-  &nbsp; • &nbsp;
   <a href="https://www.linkedin.com/in/francesco-petillo-a7285b241">LinkedIn</a>
 </p>
