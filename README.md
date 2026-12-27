@@ -26,6 +26,3 @@ If you have an idea or just want to say hello, don’t hesitate to reach out!
   &nbsp; • &nbsp;
   <a href="https://www.linkedin.com/in/francesco-petillo-a7285b241">LinkedIn</a>
 </p>
-<p align="center">
-  <i>Feel free to reach out. Always happy to connect!</i>
-</p>
