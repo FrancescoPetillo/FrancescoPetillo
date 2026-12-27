@@ -1,41 +1,31 @@
-
-<h2 align="center">Francesco Petillo</h2>
-
+ <h2 align="center">Francesco Petillo</h2>
 <p align="center">
   Computer & Cybersecurity Engineer, currently pursuing an MSc in Cybersecurity and Cloud Technologies.
 </p>
 
-### About me
+About me
 
-I'm a curious and motivated person who has always loved technology and understanding how things work.
+I’m a curious person who loves technology, exploring new ideas and understanding how things work.
 
-I have strong foundations in computer science and a genuine passion for operating systems and computer architecture. I love exploring what happens under the hood, from firmware and the boot process to system buses, memory, and hardware components.
+Feel free to explore, download and use anything you find in my repositories. If you have any questions or concerns regarding licensing, just let me know!
 
-I'm also fascinated by how systems communicate, how networks are built, and how security mechanisms protect the infrastructures we rely on every day. I enjoy learning, experimenting, breaking things in my lab, and building a deeper understanding of technology rather than simply using it.
+Let’s Connect
 
-- BSc in Computer Science and Cybersecurity — University of Naples Parthenope
-- MSc student in Cybersecurity and Cloud Technologies — University of Salerno
-- Linux enthusiast and open-source supporter
+I’d love to meet people who share similar interests, exchange ideas, learn from each other and build things together.
 
-### Let's Connect
+Whether it’s an open-source project, a technical discussion, experimenting with new technologies or simply making new friends, I’m always happy to connect.
 
-I'm always looking to meet new people who share my curiosity for technology, regardless of their experience or background.
+I’m based in Naples, Italy, but always open to meeting people from anywhere in the world.
 
-I'd love to exchange ideas, challenge each other's perspectives, learn from people who know more than I do, and share what I know with those who are just getting started.
+If you have an idea or just want to say hello, don’t hesitate to reach out!
 
-Living in Naples, I sometimes find it difficult to meet people with similar interests, so I'm particularly open to connecting with people from anywhere in the world.
-
-Whether it's a professional opportunity, an open-source project, a technical discussion, or simply experimenting with something new for fun, I'm always happy to collaborate and to made new friends.
-
----
+⸻
 
 <p align="center">
   <a href="https://github.com/FrancescoPetillo">GitHub</a>
   &nbsp; • &nbsp;
   <a href="https://www.linkedin.com/in/francesco-petillo-a7285b241">LinkedIn</a>
 </p>
-
 <p align="center">
-  <i>For more information click on my linkedin link.</i> 
+  <i>Feel free to reach out. Always happy to connect!</i>
 </p>
-
