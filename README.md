@@ -1,17 +1,9 @@
 
-
-<p align="center">
-  <img width="100%" src="https://github.com/user-attachments/assets/e80bc000-e194-4242-9426-42718d071704" alt="Francesco Petillo - GitHub Banner">
-</p>
-
 <h2 align="center">Francesco Petillo</h2>
 
 <p align="center">
   Computer & Cybersecurity Engineer, currently pursuing an MSc in Cybersecurity and Cloud Technologies.
 </p>
-
----
-
 ### About Me
 
 I'm a curious and motivated person who has always loved technology and understanding how things work.
